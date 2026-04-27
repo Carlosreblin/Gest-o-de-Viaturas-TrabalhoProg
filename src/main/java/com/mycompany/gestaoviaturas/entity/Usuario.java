@@ -4,6 +4,8 @@
  */
 package com.mycompany.gestaoviaturas.entity;
 
+import com.mycompany.gestaoviaturas.entity.enums.PerfilUser;
+
 /**
  *
  * @author aluno
@@ -12,9 +14,9 @@ public class Usuario {
     private Long idUsuario;
     private String login;
     private String password;
-    private String perfil;
+    private PerfilUser perfil;
 
-    public Usuario(Long idUsuario, String login, String password, String perfil) {
+    public Usuario(Long idUsuario, String login, String password, PerfilUser perfil) {
         this.idUsuario = idUsuario;
         this.login = login;
         this.password = password;
@@ -47,11 +49,11 @@ public class Usuario {
         this.password = password;
     }
 
-    public String getPerfil() {
+    public PerfilUser getPerfil() {
         return perfil;
     }
 
-    public void setPerfil(String perfil) {
+    public void setPerfil(PerfilUser perfil) {
         this.perfil = perfil;
     }
     

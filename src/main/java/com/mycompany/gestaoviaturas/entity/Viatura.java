@@ -4,6 +4,9 @@
  */
 package com.mycompany.gestaoviaturas.entity;
 
+import com.mycompany.gestaoviaturas.entity.enums.PrefixoViatura;
+import com.mycompany.gestaoviaturas.entity.enums.StatusViatura;
+import com.mycompany.gestaoviaturas.entity.enums.TipoViatura;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
@@ -14,18 +17,19 @@ import java.util.List;
  */
 public class Viatura {
     private long id;
-    private String tipo;
-    private String prefixo;
+    private TipoViatura tipo;
+    private PrefixoViatura prefixo;
     private String placa;
     private String modelo;
     private Date anoFabricacao;
-    private String status;
+    private StatusViatura status;
     private double quilometragemAtual;
     private String localizacaoAtual;
     private List<Manutencao> manutencoes = new ArrayList<>();
     private List<Ocorrencia> ocorrencias = new ArrayList<>();
 
-    public Viatura(long id, String tipo, String prefixo, String placa, String modelo, Date anoFabricacao, String status, double quilometragemAtual, String localizacaoAtual) {
+    public Viatura(long id, TipoViatura tipo, PrefixoViatura prefixo, String placa, String modelo, Date anoFabricacao, StatusViatura status,
+            double quilometragemAtual, String localizacaoAtual) {
         this.id = id;
         this.tipo = tipo;
         this.prefixo = prefixo;
@@ -47,19 +51,19 @@ public class Viatura {
         this.id = id;
     }
 
-    public String getTipo() {
+    public TipoViatura getTipo() {
         return tipo;
     }
 
-    public void setTipo(String tipo) {
+    public void setTipo(TipoViatura tipo) {
         this.tipo = tipo;
     }
 
-    public String getPrefixo() {
+    public PrefixoViatura getPrefixo() {
         return prefixo;
     }
 
-    public void setPrefixo(String prefixo) {
+    public void setPrefixo(PrefixoViatura prefixo) {
         this.prefixo = prefixo;
     }
 
@@ -87,11 +91,11 @@ public class Viatura {
         this.anoFabricacao = anoFabricacao;
     }
 
-    public String getStatus() {
+    public StatusViatura getStatus() {
         return status;
     }
 
-    public void setStatus(String status) {
+    public void setStatus(StatusViatura status) {
         this.status = status;
     }
 

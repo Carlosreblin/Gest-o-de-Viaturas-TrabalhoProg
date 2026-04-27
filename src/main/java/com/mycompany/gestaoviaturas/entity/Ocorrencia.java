@@ -4,6 +4,9 @@
  */
 package com.mycompany.gestaoviaturas.entity;
 
+import com.mycompany.gestaoviaturas.entity.enums.PrioridadeOcorrencia;
+import com.mycompany.gestaoviaturas.entity.enums.StatusOcorrencia;
+import com.mycompany.gestaoviaturas.entity.enums.TipoOcorrencia;
 import java.util.Date;
 
 /**
@@ -12,17 +15,18 @@ import java.util.Date;
  */
 public class Ocorrencia {
     private Long idOcorrencia;
-    private String tipo;
+    private TipoOcorrencia tipo;
     private Date data;
     private int hora;
     private String local;
     private String descricao;
-    private String status;
+    private StatusOcorrencia status;
     private String sinistro;
-    private String prioridade;
+    private PrioridadeOcorrencia prioridade;
     private Viatura veiculo;
 
-    public Ocorrencia(Long idOcorrencia, String tipo, Date data, int hora, String local, String descricao, String status, String sinistro, String prioridade, Viatura veiculo) {
+    public Ocorrencia(Long idOcorrencia, TipoOcorrencia tipo, Date data, int hora, String local, String descricao, StatusOcorrencia status, String sinistro,
+            PrioridadeOcorrencia prioridade, Viatura veiculo) {
         this.idOcorrencia = idOcorrencia;
         this.tipo = tipo;
         this.data = data;
@@ -45,11 +49,11 @@ public class Ocorrencia {
         this.idOcorrencia = idOcorrencia;
     }
 
-    public String getTipo() {
+    public TipoOcorrencia getTipo() {
         return tipo;
     }
 
-    public void setTipo(String tipo) {
+    public void setTipo(TipoOcorrencia tipo) {
         this.tipo = tipo;
     }
 
@@ -85,11 +89,11 @@ public class Ocorrencia {
         this.descricao = descricao;
     }
 
-    public String getStatus() {
+    public StatusOcorrencia getStatus() {
         return status;
     }
 
-    public void setStatus(String status) {
+    public void setStatus(StatusOcorrencia status) {
         this.status = status;
     }
 
@@ -101,11 +105,11 @@ public class Ocorrencia {
         this.sinistro = sinistro;
     }
 
-    public String getPrioridade() {
+    public PrioridadeOcorrencia getPrioridade() {
         return prioridade;
     }
 
-    public void setPrioridade(String prioridade) {
+    public void setPrioridade(PrioridadeOcorrencia prioridade) {
         this.prioridade = prioridade;
     }
 

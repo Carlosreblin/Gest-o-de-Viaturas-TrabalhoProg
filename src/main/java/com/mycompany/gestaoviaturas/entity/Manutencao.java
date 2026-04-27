@@ -4,6 +4,7 @@
  */
 package com.mycompany.gestaoviaturas.entity;
 
+import com.mycompany.gestaoviaturas.entity.enums.TipoManutencao;
 import java.util.Date;
 
 /**
@@ -12,7 +13,7 @@ import java.util.Date;
  */
 public class Manutencao {
     private long idManutencao;
-    private String tipo;
+    private TipoManutencao tipo;
     private String descricao;
     private Date dataInicio;
     private Date dataFim;
@@ -21,7 +22,8 @@ public class Manutencao {
     private double custo;
     private Viatura viatura;
 
-    public Manutencao(long idManutencao, String tipo, String descricao, Date dataInicio, Date dataFim, int horarioInicio, int horarioFim, double custo, Viatura viatura) {
+    public Manutencao(long idManutencao, TipoManutencao tipo, String descricao, Date dataInicio, Date dataFim, int horarioInicio, int horarioFim,
+            double custo, Viatura viatura) {
         this.idManutencao = idManutencao;
         this.tipo = tipo;
         this.descricao = descricao;
@@ -43,11 +45,11 @@ public class Manutencao {
         this.idManutencao = idManutencao;
     }
 
-    public String getTipo() {
+    public TipoManutencao getTipo() {
         return tipo;
     }
 
-    public void setTipo(String tipo) {
+    public void setTipo(TipoManutencao tipo) {
         this.tipo = tipo;
     }
 
